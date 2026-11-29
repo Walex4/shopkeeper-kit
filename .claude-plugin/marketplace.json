@@ -1,20 +1,20 @@
 {
-  "name": "open-shopkeeper",
+  "name": "shopkeeper-kit",
   "owner": {
     "name": "Walex4"
   },
   "metadata": {
     "description": "Run an online store from inside Claude: six departments (products, storefront, content, orders, customer desk, running the store) with agents, skills, prompts and workflows for Shopify, Etsy and WooCommerce.",
-    "version": "0.1.1"
+    "version": "0.2.0"
   },
   "plugins": [
     {
-      "name": "open-shopkeeper",
-      "source": "./plugin/open-shopkeeper",
+      "name": "shopkeeper-kit",
+      "source": "./plugin/shopkeeper-kit",
       "description": "Run an online store from inside Claude: six departments (products, storefront, content, orders, customer desk, running the store) with agents, skills, prompts and workflows for Shopify, Etsy and WooCommerce.",
-      "version": "0.1.1",
+      "version": "0.2.0",
       "license": "MIT",
-      "homepage": "https://github.com/Walex4/open-shopkeeper",
+      "homepage": "https://github.com/Walex4/shopkeeper-kit",
       "keywords": [
         "ecommerce",
         "shopify",

@@ -2,7 +2,7 @@
 name: store-setup
 description: >
   This skill should be used when the user says "set up my store", "start here", "onboard my shop",
-  "get Open Shopkeeper running", "fill in my store profile", or when any other shop skill finds
+  "get Shopkeeper Kit running", "fill in my store profile", or when any other shop skill finds
   that store/store-profile.md does not exist yet. It creates the store working folder, fills in the
   store profile from connected tools, and asks the owner only for what the tools can't answer.
 metadata:

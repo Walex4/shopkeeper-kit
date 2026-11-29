@@ -1,7 +1,7 @@
 ---
 name: house-rules
 description: >
-  This skill should be used before any store action in the Open Shopkeeper kit, whenever another
+  This skill should be used before any store action in the Shopkeeper Kit kit, whenever another
   shop skill says "load the house rules", or when the user asks "what are you allowed to do",
   "what needs my approval", "can you post/buy/refund this", or needs the platform notes for
   Shopify, Etsy or WooCommerce. It holds the approval tiers, honesty rules, privacy rules and

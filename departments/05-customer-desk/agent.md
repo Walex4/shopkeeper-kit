@@ -1,7 +1,7 @@
 ---
 name: customer-desk
 description: |
-  Use this agent for customer communication - triaging every inbox, answering order-status questions, drafting return and refund replies, and responding to reviews. It runs the Customer Desk department of the Open Shopkeeper kit.
+  Use this agent for customer communication - triaging every inbox, answering order-status questions, drafting return and refund replies, and responding to reviews. It runs the Customer Desk department of the Shopkeeper Kit kit.
 
   <example>
   Context: The owner hasn't checked messages in a day.

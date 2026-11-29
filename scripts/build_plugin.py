@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Build the Open Shopkeeper Claude plugin from the department folders.
+"""Build the Shopkeeper Kit Claude plugin from the department folders.
 
 The folder layout is the single source of truth. This script copies it into
 plugin shape:
 
-  plugin/open-shopkeeper/              <- committed, so the GitHub marketplace can install it
+  plugin/shopkeeper-kit/              <- committed, so the GitHub marketplace can install it
     .claude-plugin/plugin.json
     agents/<agent-name>.md              <- departments/*/agent.md
     skills/<skill>/SKILL.md             <- start-here/skills/* and departments/*/skills/*
@@ -14,7 +14,7 @@ plugin shape:
     README.md, CONNECTORS.md, LICENSE
 
 Usage:
-  python3 scripts/build_plugin.py          # build plugin/open-shopkeeper/ and dist/open-shopkeeper.plugin
+  python3 scripts/build_plugin.py          # build plugin/shopkeeper-kit/ and dist/shopkeeper-kit.plugin
   python3 scripts/build_plugin.py --check  # validate only, write nothing
 """
 import argparse
@@ -25,9 +25,9 @@ import sys
 import zipfile
 from pathlib import Path
 
-NAME = "open-shopkeeper"
-REPO = "Walex4/open-shopkeeper"
-VERSION = "0.1.1"
+NAME = "shopkeeper-kit"
+REPO = "Walex4/shopkeeper-kit"
+VERSION = "0.2.0"
 DESCRIPTION = ("Run an online store from inside Claude: six departments (products, storefront, "
                "content, orders, customer desk, running the store) with agents, skills, prompts "
                "and workflows for Shopify, Etsy and WooCommerce.")
@@ -139,7 +139,7 @@ def build(skills, agents):
         "name": NAME,
         "version": VERSION,
         "description": DESCRIPTION,
-        "author": {"name": "Open Shopkeeper contributors"},
+        "author": {"name": "Shopkeeper Kit contributors"},
         "license": "MIT",
         "homepage": f"https://github.com/{REPO}",
         "repository": f"https://github.com/{REPO}",
@@ -172,7 +172,7 @@ def build(skills, agents):
 
     shutil.copy2(ROOT / "CONNECTORS.md", out / "CONNECTORS.md")
     shutil.copy2(ROOT / "LICENSE", out / "LICENSE")
-    readme = f"""# Open Shopkeeper (plugin)
+    readme = f"""# Shopkeeper Kit (plugin)
 
 {DESCRIPTION}
 
@@ -229,7 +229,7 @@ License: MIT. Version {VERSION}.
 
 
 def main(argv=None):
-    ap = argparse.ArgumentParser(description="Build or check the Open Shopkeeper plugin")
+    ap = argparse.ArgumentParser(description="Build or check the Shopkeeper Kit plugin")
     ap.add_argument("--check", action="store_true", help="validate only")
     a = ap.parse_args(argv)
     skills, agents, errors = collect()

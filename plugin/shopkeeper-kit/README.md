@@ -1,13 +1,13 @@
-# Open Shopkeeper (plugin)
+# Shopkeeper Kit (plugin)
 
 Run an online store from inside Claude: six departments (products, storefront, content, orders, customer desk, running the store) with agents, skills, prompts and workflows for Shopify, Etsy and WooCommerce.
 
 ## Install
 In Claude Code:
 
-    /plugin install open-shopkeeper --marketplace Walex4/open-shopkeeper
+    /plugin install shopkeeper-kit --marketplace Walex4/shopkeeper-kit
 
-Or download `open-shopkeeper.plugin` from the repository's releases and install the file in Claude.
+Or download `shopkeeper-kit.plugin` from the repository's releases and install the file in Claude.
 
 ## Start
 Say **"set up my store"**. The `store-setup` skill creates a `store/` folder in your working folder and fills in your store profile from your connected tools.
@@ -22,4 +22,4 @@ Then try **"good morning"** for your first morning brief, or **"what can you do 
 
 Claude never types passwords or codes, never pays or refunds, and asks before changing prices, discounts, the live storefront or anything public. See the house rules.
 
-License: MIT. Version 0.1.1.
+License: MIT. Version 0.2.0.

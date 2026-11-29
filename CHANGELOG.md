@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.0 (new name)
+- Open Shopkeeper is now **Shopkeeper Kit**. The repository moved to `Walex4/shopkeeper-kit` (old links redirect) and the plugin is now `shopkeeper-kit`.
+- If you installed `open-shopkeeper`, install `shopkeeper-kit` and remove the old one. Your `store/` folder works as it is.
+- New website: https://shopkeeperkit.com
+
 ## 0.1.1 (after the first live-store test)
 - `margin-check` judges each product by its worst variant, and says where unit costs live.
 - `store-setup` fetches only the refund and shipping policies, and handles stores whose only orders are $0 test or gift orders.

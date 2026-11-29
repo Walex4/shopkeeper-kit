@@ -1,4 +1,4 @@
-# Open Shopkeeper Pro (planned)
+# Shopkeeper Kit Pro (planned)
 
 The free core in this repository is complete. It runs a store's daily work across all six departments. Pro is a paid add-on pack for sellers who want more done for them. It is sold separately and is not part of this MIT-licensed repository.
 

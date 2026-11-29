@@ -1,6 +1,8 @@
-# Open Shopkeeper
+# Shopkeeper Kit
 
 **Run an online store from inside Claude.** Six departments, each with an agent, four skills, four prompts and an end-to-end workflow. Works with **Shopify, Etsy and WooCommerce**.
+
+Website: **[shopkeeperkit.com](https://shopkeeperkit.com)**
 
 Claude does the daily work of a small store: finding products, checking margins, running sales, making content, checking orders, answering customers and briefing the owner each morning. The owner keeps the decisions and the money. Claude never types passwords, never pays or refunds, and asks before it changes prices, discounts, the live storefront or anything public.
 
@@ -42,12 +44,12 @@ Claude does the daily work of a small store: finding products, checking margins,
 In Claude Code, install it straight from this repository:
 
 ```
-/plugin install open-shopkeeper --marketplace Walex4/open-shopkeeper
+/plugin install shopkeeper-kit --marketplace Walex4/shopkeeper-kit
 ```
 
-Or download `open-shopkeeper.plugin` from the [releases](https://github.com/Walex4/open-shopkeeper/releases) and install the file in Claude. Then say: **"Set up my store."**
+Or download `shopkeeper-kit.plugin` from the [releases](https://github.com/Walex4/shopkeeper-kit/releases) and install the file in Claude. Then say: **"Set up my store."**
 
-To build the plugin yourself, run `python3 scripts/build_plugin.py`. It writes `plugin/open-shopkeeper/` and `dist/open-shopkeeper.plugin`.
+To build the plugin yourself, run `python3 scripts/build_plugin.py`. It writes `plugin/shopkeeper-kit/` and `dist/shopkeeper-kit.plugin`.
 
 ### Your first 30 minutes
 1. **"Set up my store."** Claude fills in your profile from your connected tools and asks you up to six questions.
@@ -60,7 +62,7 @@ To build the plugin yourself, run `python3 scripts/build_plugin.py`. It writes `
 ## Folder layout
 
 ```
-open-shopkeeper/
+shopkeeper-kit/
 ├── README.md               ← you are here
 ├── house-rules.md          ← approval tiers, honesty, privacy: read first
 ├── CONNECTORS.md           ← which tools fill which ~~slot
@@ -79,7 +81,7 @@ open-shopkeeper/
 │   └── 06-running-the-store/
 ├── store-template/         ← copied to store/ on setup: your profile, logs, templates
 ├── scripts/build_plugin.py ← turns the folders into a Claude plugin
-├── plugin/open-shopkeeper/ ← the built plugin (generated, don't edit by hand)
+├── plugin/shopkeeper-kit/ ← the built plugin (generated, don't edit by hand)
 ├── PRO.md                  ← what the paid pack adds
 └── LICENSE                 ← MIT
 ```
@@ -113,7 +115,7 @@ Other platforms (BigCommerce, Squarespace, Wix, TikTok Shop) are welcome as cont
 
 ## Free and Pro
 
-This repository is the complete free core, MIT-licensed. **Open Shopkeeper Pro** is a separate paid pack that adds:
+This repository is the complete free core, MIT-licensed. **Shopkeeper Kit Pro** is a separate paid pack that adds:
 - seasonal campaign kits
 - a graphics generator
 - Reel templates
@@ -127,4 +129,4 @@ See `PRO.md`. Nothing in the core is held back to sell Pro.
 ---
 
 ## Not affiliated
-Open Shopkeeper is an independent project. It is not affiliated with or endorsed by Anthropic, Shopify, Etsy, WooCommerce or Automattic. Platform rules and fees change, so check the platform's own pages. Nothing here is legal, tax or financial advice.
+Shopkeeper Kit is an independent project. It is not affiliated with or endorsed by Anthropic, Shopify, Etsy, WooCommerce or Automattic. Platform rules and fees change, so check the platform's own pages. Nothing here is legal, tax or financial advice.
