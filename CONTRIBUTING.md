@@ -13,6 +13,7 @@ Thanks for helping make store work easier for small sellers.
 - No real store data, customer names, supplier costs, keys or screenshots of admin pages in the repo.
 - Skills are instructions for Claude: imperative, specific and short. Detailed material goes in a `references/` folder next to the SKILL.md.
 - Edit the department folders, never `plugin/` (it's generated). Run `python3 scripts/build_plugin.py` and commit the rebuilt `plugin/` with your change.
+- If you change a `prompts.md`, run `python3 scripts/build_site.py` so the website's prompts library matches.
 - Run the margin tests: `python3 departments/01-products-sourcing/skills/margin-check/scripts/test_margin.py`.
 - The same checks run automatically on every pull request. A pull request that changes the source without rebuilding `plugin/` fails the check.
 - Report safety problems privately; see `SECURITY.md`.

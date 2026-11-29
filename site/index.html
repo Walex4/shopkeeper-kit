@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="no-js">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -16,6 +16,11 @@
 <meta property="og:image:alt" content="Shopkeeper Kit: run your shop from inside Claude. Free and open source, for Shopify, Etsy and WooCommerce stores.">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="icon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#2340d3">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Shopkeeper Kit","applicationCategory":"BusinessApplication","operatingSystem":"Claude","description":"A free, open-source kit that lets Claude do the daily work of a Shopify, Etsy or WooCommerce store while the owner keeps the decisions and the money.","url":"https://shopkeeperkit.com/","downloadUrl":"https://github.com/Walex4/shopkeeper-kit/releases/latest","license":"https://opensource.org/licenses/MIT","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"codeRepository":"https://github.com/Walex4/shopkeeper-kit"}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -152,6 +157,59 @@
   .folder p { margin: 0 0 12px; font-size: 1.02rem; }
   .folder code { font-family: var(--mono); font-size: 0.85rem; background: #fff; padding: 2px 5px; border-radius: 4px; }
 
+  .version { margin: 12px 0 0; font-size: 0.92rem; color: #dfe4ff; }
+
+  /* Example conversation */
+  .demo { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); gap: 56px; align-items: start; }
+  .demo .note { color: var(--muted); font-size: 0.98rem; margin: 18px 0 0; }
+  .chat { background: #fff; border: 1px solid var(--rule); border-radius: 16px; padding: 22px; display: flex; flex-direction: column; gap: 14px; }
+  .msg { max-width: 88%; border-radius: 14px; padding: 12px 16px; font-size: 1rem; line-height: 1.5; }
+  .msg p { margin: 0 0 8px; } .msg p:last-child { margin: 0; }
+  .msg ol { margin: 0 0 8px; padding-left: 1.2em; }
+  .msg .who { display: block; font-size: 0.8rem; color: var(--muted); margin-bottom: 4px; }
+  .owner { align-self: flex-end; background: var(--ink); color: #fff; }
+  .owner .who { color: #aab1c3; }
+  .claude { align-self: flex-start; background: var(--mist); }
+  .claude b { font-weight: 750; }
+
+  /* Tabs (install guide, prompts library) */
+  .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 24px; }
+  .tabs button { font: 600 0.95rem var(--sans); border: 1.5px solid var(--ink); background: transparent; color: var(--ink); border-radius: 999px; padding: 8px 16px; cursor: pointer; }
+  .tabs button[aria-selected="true"] { background: var(--ink); color: #fff; }
+  .js [role="tabpanel"][hidden] { display: none; }
+  .panel-title { display: none; }
+  .no-js .panel-title { display: block; margin: 28px 0 12px; font-size: 1.15rem; }
+
+  .prompts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+  .prompt { position: relative; background: #fff; border: 1px solid var(--rule); border-radius: 12px; padding: 20px 20px 60px; }
+  .prompt h4 { margin: 0 0 8px; font-size: 1.08rem; font-weight: 750; font-variation-settings: "wdth" 108; }
+  .prompt p { margin: 0; font-size: 0.98rem; color: #2a2f3b; }
+  .prompt mark { background: #fff3c4; color: inherit; border-radius: 3px; padding: 0 2px; }
+  .copy { position: absolute; left: 20px; bottom: 16px; font: 700 0.9rem var(--sans); border: 0; border-radius: 8px; background: var(--tag); color: var(--ink); padding: 7px 14px; cursor: pointer; }
+  .copy:hover { background: #ffe07a; }
+
+  .guide { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr); gap: 56px; }
+  .need { background: var(--mist); border-radius: 12px; padding: 26px 26px 28px; align-self: start; }
+  .need h3 { margin: 0 0 10px; font-size: 1.2rem; font-weight: 800; font-variation-settings: "wdth" 110; }
+  .need ul { margin: 0 0 4px; padding-left: 1.1em; }
+  .need li { margin: 0 0 8px; font-size: 1.02rem; }
+  .need h3 + ul + h3 { margin-top: 22px; }
+  .cmd { display: flex; align-items: stretch; background: var(--ink); border-radius: 10px; overflow: hidden; margin: 8px 0 4px; }
+  .cmd code { flex: 1; min-width: 0; padding: 11px 14px; font-family: var(--mono); font-size: 0.84rem; color: #fff; overflow-wrap: anywhere; }
+  .cmd .copy { position: static; border-radius: 0; padding: 0 16px; }
+  .inline-code { font-family: var(--mono); font-size: 0.85rem; background: var(--mist); padding: 2px 5px; border-radius: 4px; }
+  .first { margin-top: 44px; }
+  .first h3 { margin: 0 0 6px; font-size: 1.25rem; font-weight: 800; font-variation-settings: "wdth" 110; }
+
+  .faq { max-width: 760px; }
+  .faq details { border-top: 1px solid var(--rule); }
+  .faq details:last-child { border-bottom: 1px solid var(--rule); }
+  .faq summary { cursor: pointer; padding: 18px 0; font-weight: 700; font-size: 1.08rem; list-style: none; display: flex; justify-content: space-between; gap: 16px; }
+  .faq summary::-webkit-details-marker { display: none; }
+  .faq summary::after { content: "+"; font-weight: 700; color: var(--blue); font-size: 1.3rem; line-height: 1; }
+  .faq details[open] summary::after { content: "–"; }
+  .faq details p { margin: 0 0 18px; max-width: 64ch; }
+
   .pro { max-width: 68ch; }
   .pro p { margin: 0 0 16px; }
 
@@ -167,6 +225,7 @@
     .keys { grid-template-columns: minmax(0, 1fr); }
     .keys > div + div { border-left: 0; border-top: 2px solid var(--ink); }
     .start { grid-template-columns: minmax(0, 1fr); gap: 40px; }
+    .demo, .guide { grid-template-columns: minmax(0, 1fr); gap: 36px; }
   }
   @media (max-width: 600px) {
     .wrap { padding: 0 16px; }
@@ -176,6 +235,9 @@
     .depts, .plats { grid-template-columns: 1fr; gap: 34px; }
     .install code { font-size: 0.8rem; }
     .install button { min-width: 76px; padding: 0 14px; }
+    .prompts { grid-template-columns: minmax(0, 1fr); }
+    .msg { max-width: 96%; }
+    .chat { padding: 16px; }
   }
   @media (prefers-reduced-motion: no-preference) {
     .receipt { animation: print 900ms cubic-bezier(.2,.7,.2,1) both 150ms; }
@@ -189,8 +251,10 @@
     <header class="bar">
       <a class="mark" href="/"><img src="icon.png" alt="">Shopkeeper Kit</a>
       <nav class="links" aria-label="Main">
-        <a class="hide-sm" href="#departments">Departments</a>
-        <a class="hide-sm" href="#start">Get started</a>
+        <a class="hide-sm" href="#example">Example</a>
+        <a class="hide-sm" href="#prompts">Prompts</a>
+        <a class="hide-sm" href="#start">Install</a>
+        <a class="hide-sm" href="#faq">FAQ</a>
         <a href="https://github.com/Walex4/shopkeeper-kit">GitHub</a>
       </nav>
     </header>
@@ -208,6 +272,7 @@
           <a href="https://github.com/Walex4/shopkeeper-kit/releases/latest">Download the plugin file</a>
           <a href="https://github.com/Walex4/shopkeeper-kit">Read the code on GitHub</a>
         </div>
+        <p class="version" id="version">Latest release: v0.3.0 · MIT license</p>
       </div>
 
       <div class="receipt" role="img" aria-label="An example receipt of one day's work: morning brief sent, orders checked, margins checked, posts scheduled, replies sent, a sale set to end. Two decisions wait for the owner. Zero prices changed without asking, zero passwords typed, zero refunds issued.">
@@ -232,6 +297,38 @@
 </div>
 
 <main>
+  <section id="example">
+    <div class="wrap demo">
+      <div>
+        <h2>What a morning looks like</h2>
+        <p class="intro">Say good morning and Claude tells you what happened, what needs you and what to focus on. Ask for a sale and it checks every margin first, then waits for your yes.</p>
+        <p class="note">An example conversation with a made-up store. Your brief uses your own orders, stock and deadlines.</p>
+      </div>
+      <div class="chat" aria-label="Example conversation between a store owner and Claude">
+        <div class="msg owner"><span class="who">You</span>Good morning.</div>
+        <div class="msg claude"><span class="who">Claude</span>
+          <p><b>Needs you</b></p>
+          <ol>
+            <li>Pay the supplier order for #1043 ($18.40): it’s prepared in your supplier app under Awaiting payment.</li>
+            <li>Maya asked to change the address on order #1042. The reply is drafted; say yes to send it.</li>
+          </ol>
+          <p><b>Yesterday:</b> 3 orders, $142, about $41 profit, 212 visits (up 18%).</p>
+          <p><b>Shipping:</b> all on track. <b>Stock:</b> the candle holder is down to 4.</p>
+          <p><b>Today’s focus:</b> reply to the creator who said yes, then two posts go out at noon.</p>
+        </div>
+        <div class="msg owner"><span class="who">You</span>Can we do 25% off this weekend?</div>
+        <div class="msg claude"><span class="who">Claude</span>
+          <p>25% would take the ceramic planter below your margin floor: it makes $1.10 at 25% off. 20% keeps every product above it, and your top three sellers make $6.40, $5.90 and $4.75 per order.</p>
+          <p>Plan: 20% off, Friday 9 AM to Sunday 11:59 PM, taken off in the cart, with the banner on a theme copy for you to publish. Schedule it?</p>
+        </div>
+        <div class="msg owner"><span class="who">You</span>Yes, 20%.</div>
+        <div class="msg claude"><span class="who">Claude</span>
+          <p>Scheduled and checked: the discount shows Scheduled for Friday 9 AM and ends Sunday at 11:59 PM by itself. It’s in your action log.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section id="departments">
     <div class="wrap">
       <h2>Six departments, one owner</h2>
@@ -354,26 +451,268 @@
     </div>
   </section>
 
+  <section id="prompts">
+    <div class="wrap">
+      <h2>Copy a prompt</h2>
+      <p class="intro">Twenty-four prompts that come with the kit, four per department. Fill in the highlighted brackets and paste into Claude. Each one uses your store profile, so you don’t repeat your fees or suppliers.</p>
+<!-- prompts:start -->
+<div class="pl" data-tabs>
+  <div class="tabs" role="tablist" aria-label="Departments">
+    <button type="button" role="tab" id="pl-tab-1" aria-controls="pl-1" aria-selected="true">Products &amp; Sourcing</button>
+    <button type="button" role="tab" id="pl-tab-2" aria-controls="pl-2" aria-selected="false">Storefront &amp; Promotions</button>
+    <button type="button" role="tab" id="pl-tab-3" aria-controls="pl-3" aria-selected="false">Content &amp; Social</button>
+    <button type="button" role="tab" id="pl-tab-4" aria-controls="pl-4" aria-selected="false">Orders &amp; Fulfillment</button>
+    <button type="button" role="tab" id="pl-tab-5" aria-controls="pl-5" aria-selected="false">Customer Desk</button>
+    <button type="button" role="tab" id="pl-tab-6" aria-controls="pl-6" aria-selected="false">Running the Store</button>
+  </div>
+  <div class="panel" role="tabpanel" id="pl-1" aria-labelledby="pl-tab-1">
+    <h3 class="panel-title">Products &amp; Sourcing</h3>
+    <div class="prompts">
+      <article class="prompt">
+        <h4>Find new products</h4>
+        <p id="p1">Find 5 products for <mark>[audience]</mark> that sell for <mark>[$X–$Y]</mark>, cost little enough to keep my margin floor at <mark>[planned discount]</mark>% off, and ship to <mark>[country]</mark> within <mark>[N]</mark> days. Avoid anything with brand names, characters or health claims. Give me a shortlist table and your top 3 with reasons.</p>
+        <button type="button" class="copy" data-copy-target="p1" aria-label="Copy the prompt: Find new products">Copy</button>
+      </article>
+      <article class="prompt">
+        <h4>Check margins across the catalog</h4>
+        <p id="p2">Run a margin check on every active product at full price and at <mark>[X]</mark>% off. Show profit per order, flag anything below my margin floor, and give the highest safe discount for each.</p>
+        <button type="button" class="copy" data-copy-target="p2" aria-label="Copy the prompt: Check margins across the catalog">Copy</button>
+      </article>
+      <article class="prompt">
+        <h4>Rewrite a listing</h4>
+        <p id="p3">Rewrite the listing for <mark>[product]</mark> for <mark>[platform]</mark>. Keep every fact from the supplier specs, add a gift angle for <mark>[occasion]</mark>, and give me the title, description, bullets, SEO fields (or 13 Etsy tags) and alt text. Save it as a draft. Don't publish.</p>
+        <button type="button" class="copy" data-copy-target="p3" aria-label="Copy the prompt: Rewrite a listing">Copy</button>
+      </article>
+      <article class="prompt">
+        <h4>Back up my best sellers</h4>
+        <p id="p4">Find a backup supplier for my top <mark>[5]</mark> sellers by revenue over the last 90 days. Compare cost, shipping time to <mark>[country]</mark>, rating and stock with my current supplier, run margins, and update products-watch.csv. Don't switch anything yet.</p>
+        <button type="button" class="copy" data-copy-target="p4" aria-label="Copy the prompt: Back up my best sellers">Copy</button>
+      </article>
+    </div>
+  </div>
+  <div class="panel" role="tabpanel" id="pl-2" aria-labelledby="pl-tab-2">
+    <h3 class="panel-title">Storefront &amp; Promotions</h3>
+    <div class="prompts">
+      <article class="prompt">
+        <h4>Plan a sale</h4>
+        <p id="p5">Plan a <mark>[occasion]</mark> sale from <mark>[start date/time]</mark> to <mark>[end date/time]</mark>. Find the deepest discount that keeps every included product above my margin floor, recommend a depth, list the products, and draft the banner, discount settings and announcement plan. Don't create anything until I say yes.</p>
+        <button type="button" class="copy" data-copy-target="p5" aria-label="Copy the prompt: Plan a sale">Copy</button>
+      </article>
+      <article class="prompt">
+        <h4>Check Google Shopping</h4>
+        <p id="p6">Run a shopping feed check. List disapproved or limited products, price or availability mismatches, and any promotion that isn't approved. Fix what can be fixed in the product data and tell me what needs me.</p>
+        <button type="button" class="copy" data-copy-target="p6" aria-label="Copy the prompt: Check Google Shopping">Copy</button>
+      </article>
+      <article class="prompt">
+        <h4>Write a gift guide</h4>
+        <p id="p7">Write a gift guide page called "<mark>[title]</mark>" for <mark>[audience]</mark>, using <mark>[6–10]</mark> products from my catalog in different price bands. Include a short intro, one line per product, and SEO title and meta. Draft it only.</p>
+        <button type="button" class="copy" data-copy-target="p7" aria-label="Copy the prompt: Write a gift guide">Copy</button>
+      </article>
+      <article class="prompt">
+        <h4>Change the storefront safely</h4>
+        <p id="p8">Make this change to the storefront: <mark>[describe the change]</mark>. Do it on a copy of the theme (or staging), show me a preview and a before/after, and tell me exactly what to click to publish.</p>
+        <button type="button" class="copy" data-copy-target="p8" aria-label="Copy the prompt: Change the storefront safely">Copy</button>
+      </article>
+    </div>
+  </div>
+  <div class="panel" role="tabpanel" id="pl-3" aria-labelledby="pl-tab-3">
+    <h3 class="panel-title">Content &amp; Social</h3>
+    <div class="prompts">
+      <article class="prompt">
+        <h4>Plan a week of free traffic</h4>
+        <p id="p9">Plan next week's organic content: <mark>[N]</mark> Instagram Stories, <mark>[N]</mark> Reels and <mark>[N]</mark> Pinterest pins, built around <mark>[products or theme]</mark>. Give me a day-by-day table, the graphic or video brief for each, and draft captions. I'll approve the batch before anything is scheduled.</p>
+        <button type="button" class="copy" data-copy-target="p9" aria-label="Copy the prompt: Plan a week of free traffic">Copy</button>
+      </article>
+      <article class="prompt">
+        <h4>Write captions</h4>
+        <p id="p10">Write captions for these posts: <mark>[list]</mark>. Follow the platform rules: no prices, 3–5 relevant hashtags, "link in bio" on Instagram, keyword-rich titles and descriptions on Pinterest, and alt text for each image.</p>
+        <button type="button" class="copy" data-copy-target="p10" aria-label="Copy the prompt: Write captions">Copy</button>
+      </article>
+      <article class="prompt">
+        <h4>Find creators</h4>
+        <p id="p11">Find <mark>[10]</mark> creators with <mark>[1k–50k]</mark> followers who post about <mark>[niche]</mark> for an audience mostly in <mark>[country]</mark>. Check that their engagement looks real and that they disclose gifted posts. Shortlist the best <mark>[5]</mark> with why, and draft a first DM for each using my template.</p>
+        <button type="button" class="copy" data-copy-target="p11" aria-label="Copy the prompt: Find creators">Copy</button>
+      </article>
+      <article class="prompt">
+        <h4>Follow up with gifted creators</h4>
+        <p id="p12">Check creators.csv. For anyone whose gift was delivered <mark>[5+]</mark> days ago with no post, draft the single follow-up. For anyone who posted, draft a thank-you and the repost caption with credit and the "received free" note.</p>
+        <button type="button" class="copy" data-copy-target="p12" aria-label="Copy the prompt: Follow up with gifted creators">Copy</button>
+      </article>
+    </div>
+  </div>
+  <div class="panel" role="tabpanel" id="pl-4" aria-labelledby="pl-tab-4">
+    <h3 class="panel-title">Orders &amp; Fulfillment</h3>
+    <div class="prompts">
+      <article class="prompt">
+        <h4>Check new orders</h4>
+        <p id="p13">Check every order from the last <mark>[24 hours]</mark>. For each one: payment captured, risk level, address complete (including a phone number if my supplier needs one), discount applied correctly, any gift note. Tell me which are clear to fulfill and which need me.</p>
+        <button type="button" class="copy" data-copy-target="p13" aria-label="Copy the prompt: Check new orders">Copy</button>
+      </article>
+      <article class="prompt">
+        <h4>Prepare supplier orders</h4>
+        <p id="p14">Prepare the supplier orders for all paid, unfulfilled orders in <mark>[supplier app]</mark>. Check that variants match, the cost hasn't jumped past my margin floor, and the shipping method meets my delivery promise. Stop before payment and tell me exactly what to click.</p>
+        <button type="button" class="copy" data-copy-target="p14" aria-label="Copy the prompt: Prepare supplier orders">Copy</button>
+      </article>
+      <article class="prompt">
+        <h4>Find late shipments</h4>
+        <p id="p15">Run a tracking update on every open order. Flag anything not shipped within my processing time, anything with no tracking movement in 5+ days, and anything that will miss the delivery estimate. Draft the delay notices.</p>
+        <button type="button" class="copy" data-copy-target="p15" aria-label="Copy the prompt: Find late shipments">Copy</button>
+      </article>
+      <article class="prompt">
+        <h4>Create a gift code</h4>
+        <p id="p16">Create a single-use, 100% off code for <mark>[product]</mark> for <mark>[creator first name]</mark>, limited to that product and one use, and expiring on <mark>[date]</mark>. Show me the settings before you create it.</p>
+        <button type="button" class="copy" data-copy-target="p16" aria-label="Copy the prompt: Create a gift code">Copy</button>
+      </article>
+    </div>
+  </div>
+  <div class="panel" role="tabpanel" id="pl-5" aria-labelledby="pl-tab-5">
+    <h3 class="panel-title">Customer Desk</h3>
+    <div class="prompts">
+      <article class="prompt">
+        <h4>Triage everything</h4>
+        <p id="p17">Triage all my inboxes since <mark>[time]</mark>: store email, <mark>[platform]</mark> inbox, <mark>[Instagram/Facebook]</mark> DMs, <mark>[Etsy messages]</mark>. Sort by category and urgency, answer anything an approved template covers, draft replies for the rest, and flag scams and anything that needs me.</p>
+        <button type="button" class="copy" data-copy-target="p17" aria-label="Copy the prompt: Triage everything">Copy</button>
+      </article>
+      <article class="prompt">
+        <h4>Answer &quot;where is my order?&quot;</h4>
+        <p id="p18"><mark>[First name]</mark> asked where order <mark>[number]</mark> is. Look it up, check tracking, and reply using the right template. Give an estimate, not a promise.</p>
+        <button type="button" class="copy" data-copy-target="p18" aria-label="Copy the prompt: Answer &quot;where is my order?&quot;">Copy</button>
+      </article>
+      <article class="prompt">
+        <h4>Handle a return or damage claim</h4>
+        <p id="p19"><mark>[First name]</mark> says order <mark>[number]</mark> arrived <mark>[damaged/wrong/late]</mark> and sent <mark>[photos?]</mark>. Check my policy and the order, recommend the fairest option that fits the policy, draft the reply, and tell me exactly what to click if a refund is needed.</p>
+        <button type="button" class="copy" data-copy-target="p19" aria-label="Copy the prompt: Handle a return or damage claim">Copy</button>
+      </article>
+      <article class="prompt">
+        <h4>Reply to reviews</h4>
+        <p id="p20">Draft replies to every new review from the last <mark>[7 days]</mark>. Thank the happy ones specifically, and for anything under 4 stars, acknowledge it and offer a concrete fix. Note "received free" where the reviewer got the item as a gift. Show me before posting.</p>
+        <button type="button" class="copy" data-copy-target="p20" aria-label="Copy the prompt: Reply to reviews">Copy</button>
+      </article>
+    </div>
+  </div>
+  <div class="panel" role="tabpanel" id="pl-6" aria-labelledby="pl-tab-6">
+    <h3 class="panel-title">Running the Store</h3>
+    <div class="prompts">
+      <article class="prompt">
+        <h4>Morning brief</h4>
+        <p id="p21">Give me this morning's brief: overnight orders and profit, what needs me (with exact clicks), sale status, inbox items that need me, late shipments, stock risks, what's posting today, deadlines in the next 7 days, and the one thing I should focus on.</p>
+        <button type="button" class="copy" data-copy-target="p21" aria-label="Copy the prompt: Morning brief">Copy</button>
+      </article>
+      <article class="prompt">
+        <h4>What needs me?</h4>
+        <p id="p22">Show me everything waiting for my approval, grouped by department, with the exact change, cost or impact, and deadline. I'll answer each with yes, no or edit.</p>
+        <button type="button" class="copy" data-copy-target="p22" aria-label="Copy the prompt: What needs me?">Copy</button>
+      </article>
+      <article class="prompt">
+        <h4>Weekly numbers</h4>
+        <p id="p23">Run the weekly numbers for <mark>[Mon–Sun]</mark>: sessions by source, conversion rate, orders, AOV, revenue, profit per order and in total, overhead, top products, content and creator results. Compare with last week and my goal, and give me 3 things to change next week.</p>
+        <button type="button" class="copy" data-copy-target="p23" aria-label="Copy the prompt: Weekly numbers">Copy</button>
+      </article>
+      <article class="prompt">
+        <h4>Deadlines</h4>
+        <p id="p24">Update my deadlines: holiday order-by dates for my main market based on my suppliers' processing and transit times, sale start and end times, tax or VAT filing reminders, platform notices, and creator content due dates. Set reminders for the next 30 days.</p>
+        <button type="button" class="copy" data-copy-target="p24" aria-label="Copy the prompt: Deadlines">Copy</button>
+      </article>
+    </div>
+  </div>
+</div>
+<!-- prompts:end -->
+    </div>
+  </section>
+
   <section id="start">
-    <div class="wrap start">
-      <div>
-        <h2>Your first 30 minutes</h2>
-        <p class="intro">After installing, say these four things to Claude, in this order.</p>
-        <ol class="steps">
-          <li><div><span class="say">“Set up my store.”</span>Claude fills in your store profile from your connected tools and asks you up to six questions.</div></li>
-          <li><div><span class="say">“Good morning.”</span>Your first morning brief, on your real data.</div></li>
-          <li><div><span class="say">“Check margins on every product at full price and 20% off.”</span>See exactly what you make on each order, after fees.</div></li>
-          <li><div><span class="say">“What can you do for my store?”</span>The full map of departments, prompts and workflows.</div></li>
-        </ol>
-      </div>
-      <div class="folder">
-        <h3>Not using Claude Code?</h3>
-        <p>Download the repository and add the folder to any Claude project. Then say:</p>
-        <p><code>Read house-rules.md and README.md, then run the store-setup skill in start-here/skills.</code></p>
-        <p>Claude creates a <code>store/</code> folder next to the kit with your profile and logs.</p>
-        <p><a href="https://github.com/Walex4/shopkeeper-kit/archive/refs/heads/main.zip">Download the folder (.zip)</a></p>
+    <div class="wrap">
+      <h2>Install it</h2>
+      <p class="intro">Pick how you use Claude. All three give you the same six departments and house rules.</p>
+      <div class="guide">
+        <div data-tabs>
+          <div class="tabs" role="tablist" aria-label="How you use Claude">
+            <button type="button" role="tab" id="in-tab-1" aria-controls="in-1" aria-selected="true">Claude Code</button>
+            <button type="button" role="tab" id="in-tab-2" aria-controls="in-2" aria-selected="false">Claude app</button>
+            <button type="button" role="tab" id="in-tab-3" aria-controls="in-3" aria-selected="false">As a folder</button>
+          </div>
+          <div role="tabpanel" id="in-1" aria-labelledby="in-tab-1">
+            <ol class="steps">
+              <li><div>Open Claude Code in the folder where you want your store files to live.</div></li>
+              <li><div>Run:
+                <div class="cmd"><code id="cmd-code">/plugin install shopkeeper-kit --marketplace Walex4/shopkeeper-kit</code><button type="button" class="copy" data-copy-target="cmd-code" aria-label="Copy the install command">Copy</button></div></div></li>
+              <li><div>Say <b>“Set up my store.”</b> Claude creates a <span class="inline-code">store/</span> folder with your profile and logs, and asks you up to six questions.</div></li>
+            </ol>
+          </div>
+          <div role="tabpanel" id="in-2" aria-labelledby="in-tab-2">
+            <ol class="steps">
+              <li><div>Download <a href="https://github.com/Walex4/shopkeeper-kit/releases/latest">shopkeeper-kit.plugin</a> from the latest release.</div></li>
+              <li><div>Add it to Claude: open the file in the Claude app, or upload it under <b>Customize → Plugins</b>.</div></li>
+              <li><div>Connect your store’s connector in Claude, such as the Shopify connector.</div></li>
+              <li><div>Say <b>“Set up my store.”</b></div></li>
+            </ol>
+          </div>
+          <div role="tabpanel" id="in-3" aria-labelledby="in-tab-3">
+            <ol class="steps">
+              <li><div><a href="https://github.com/Walex4/shopkeeper-kit/archive/refs/heads/main.zip">Download the folder (.zip)</a> and unzip it.</div></li>
+              <li><div>Add the folder to a Claude project, or connect it as a working folder.</div></li>
+              <li><div>Say: <b>“Read house-rules.md and README.md, then run the store-setup skill in start-here/skills.”</b></div></li>
+            </ol>
+          </div>
+          <div class="first">
+            <h3>Your first 30 minutes</h3>
+            <ol class="steps">
+              <li><div><span class="say">“Set up my store.”</span>Claude fills in your store profile from your connected tools.</div></li>
+              <li><div><span class="say">“Good morning.”</span>Your first morning brief, on your real data.</div></li>
+              <li><div><span class="say">“Check margins on every product at full price and 20% off.”</span>See exactly what you make on each order, after fees.</div></li>
+              <li><div><span class="say">“What can you do for my store?”</span>The full map of departments, prompts and workflows.</div></li>
+            </ol>
+          </div>
+        </div>
+        <aside class="need">
+          <h3>What you need</h3>
+          <ul>
+            <li>Claude Code, or the Claude app with plugins.</li>
+            <li>A store on Shopify, Etsy or WooCommerce.</li>
+            <li>Ideally, your platform’s connector in Claude. Without one, Claude uses the browser while you stay signed in.</li>
+          </ul>
+          <h3>Updating</h3>
+          <ul>
+            <li>Claude Code: run <span class="inline-code">/plugin marketplace update shopkeeper-kit</span>.</li>
+            <li>Plugin file: download the new release and add it again. Your <span class="inline-code">store/</span> folder stays as it is.</li>
+          </ul>
+        </aside>
       </div>
     </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap"><div class="faq">
+      <h2>Questions</h2>
+      <details>
+        <summary>What does it cost?</summary>
+        <p>The kit is free and MIT-licensed. You use it with your own Claude plan and your own store. A paid Pro pack is planned for extras, and nothing in the free kit is held back for it.</p>
+      </details>
+      <details>
+        <summary>Can Claude spend my money or change prices on its own?</summary>
+        <p>No. Prices, discounts, your live storefront, public posts and new messages need your yes in the chat first. Paying suppliers, buying, refunds, ad spend, passwords and sign-ins are never Claude’s to do: it prepares everything and tells you exactly what to click.</p>
+      </details>
+      <details>
+        <summary>Where does my store data go?</summary>
+        <p>The kit is a set of instructions, not a service. Claude reads your store through the tools you connect, and the kit’s files (your profile, logs and approvals list) live in a <span class="inline-code">store/</span> folder you control. Nothing is sent to us.</p>
+      </details>
+      <details>
+        <summary>Does it work with my platform?</summary>
+        <p>It was tested on a live Shopify store. The WooCommerce notes were checked on a WooCommerce test site, and the Etsy notes are written from Etsy’s own help pages. If you run an Etsy or WooCommerce shop, please <a href="https://github.com/Walex4/shopkeeper-kit/issues/new/choose">tell us what didn’t match</a>.</p>
+      </details>
+      <details>
+        <summary>Do I need to know how to code?</summary>
+        <p>No. You talk to Claude in plain words, and the kit tells it how to do the store work. The prompts above are a good place to start.</p>
+      </details>
+      <details>
+        <summary>Is this made by Anthropic or Shopify?</summary>
+        <p>No. Shopkeeper Kit is an independent open-source project, not affiliated with or endorsed by Anthropic, Shopify, Etsy, WooCommerce or Automattic.</p>
+      </details>
+      <details>
+        <summary>How can I help?</summary>
+        <p>Try it on your store and <a href="https://github.com/Walex4/shopkeeper-kit/issues/new/choose">open an issue</a> when something doesn’t fit, or send a pull request. Platform notes for BigCommerce, Squarespace, Wix and TikTok Shop are especially welcome. See <a href="https://github.com/Walex4/shopkeeper-kit/blob/main/CONTRIBUTING.md">CONTRIBUTING.md</a>.</p>
+      </details>
+    </div></div>
   </section>
 
   <section id="pro">
@@ -387,28 +726,71 @@
 
 <footer>
   <div class="wrap row">
-    <p>Shopkeeper Kit is an independent project, not affiliated with or endorsed by Anthropic, Shopify, Etsy, WooCommerce or Automattic. Platform rules and fees change, so check each platform’s own pages. Nothing here is legal, tax or financial advice.</p>
+    <p>Shopkeeper Kit is an independent project, not affiliated with or endorsed by Anthropic, Shopify, Etsy, WooCommerce or Automattic. Platform rules and fees change, so check each platform’s own pages. Nothing here is legal, tax or financial advice. This site counts visits with Cloudflare Web Analytics, which uses no cookies.</p>
     <p><a href="https://github.com/Walex4/shopkeeper-kit">GitHub</a> &nbsp; <a href="https://github.com/Walex4/shopkeeper-kit/blob/main/LICENSE">MIT license</a></p>
   </div>
 </footer>
 
 <script>
   (function () {
-    var btn = document.getElementById('copy');
-    var cmd = document.getElementById('cmd').textContent;
-    btn.addEventListener('click', function () {
-      function done() { btn.textContent = 'Copied'; setTimeout(function () { btn.textContent = 'Copy'; }, 1800); }
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(cmd).then(done, fallback);
-      } else { fallback(); }
+    var root = document.documentElement;
+    root.classList.remove('no-js'); root.classList.add('js');
+
+    // Copy buttons
+    function copyText(text, btn) {
+      var label = btn.textContent;
+      function done() { btn.textContent = 'Copied'; setTimeout(function () { btn.textContent = label; }, 1600); }
       function fallback() {
         var t = document.createElement('textarea');
-        t.value = cmd; t.setAttribute('readonly', ''); t.style.position = 'absolute'; t.style.left = '-9999px';
+        t.value = text; t.setAttribute('readonly', ''); t.style.position = 'absolute'; t.style.left = '-9999px';
         document.body.appendChild(t); t.select();
         try { document.execCommand('copy'); done(); } catch (e) {}
         document.body.removeChild(t);
       }
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, fallback);
+      else fallback();
+    }
+    document.getElementById('copy').addEventListener('click', function () {
+      copyText(document.getElementById('cmd').textContent, this);
     });
+    document.querySelectorAll('[data-copy-target]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        copyText(document.getElementById(btn.getAttribute('data-copy-target')).textContent.trim(), btn);
+      });
+    });
+
+    // Tabs
+    document.querySelectorAll('[data-tabs]').forEach(function (group) {
+      var tabs = Array.prototype.slice.call(group.querySelectorAll('[role="tab"]'));
+      function select(tab, focus) {
+        tabs.forEach(function (t) {
+          var on = t === tab;
+          t.setAttribute('aria-selected', on ? 'true' : 'false');
+          t.tabIndex = on ? 0 : -1;
+          document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+        });
+        if (focus) tab.focus();
+      }
+      tabs.forEach(function (tab, i) {
+        tab.addEventListener('click', function () { select(tab); });
+        tab.addEventListener('keydown', function (e) {
+          if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+            e.preventDefault();
+            var next = tabs[(i + (e.key === 'ArrowRight' ? 1 : tabs.length - 1)) % tabs.length];
+            select(next, true);
+          }
+        });
+      });
+      select(tabs[0]);
+    });
+
+    // Latest release from GitHub (falls back to the text already on the page)
+    fetch('https://api.github.com/repos/Walex4/shopkeeper-kit/releases/latest')
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (d) {
+        if (d && d.tag_name) document.getElementById('version').textContent = 'Latest release: ' + d.tag_name + ' · MIT license';
+      })
+      .catch(function () {});
   })();
 </script>
 </body>

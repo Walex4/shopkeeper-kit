@@ -83,6 +83,7 @@ shopkeeper-kit/
 │   └── 06-running-the-store/
 ├── store-template/         ← copied to store/ on setup: your profile, logs, templates
 ├── scripts/build_plugin.py ← turns the folders into a Claude plugin
+├── scripts/build_site.py   ← copies the prompts into the website
 ├── plugin/shopkeeper-kit/  ← the built plugin (generated, don't edit by hand)
 ├── site/                   ← the website, shopkeeperkit.com
 ├── PRO.md                  ← what the paid pack adds
