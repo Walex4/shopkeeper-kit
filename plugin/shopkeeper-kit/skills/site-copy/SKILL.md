@@ -38,6 +38,13 @@ Write the words shoppers read between landing and checkout. They should be clear
 - No fake social proof ("loved by 10,000 customers") unless the number is real and current.
 - Add an SEO title (60 characters or fewer) and a meta description (155 characters or fewer) for new pages.
 
+## When a fact changes everywhere
+When a date, promise or policy changes (for example, a holiday order-by date or a delivery estimate), find every place it appears before you change any of them:
+1. Search the policies, every page, every blog post (gift guides especially), the FAQ, product descriptions, the announcement bar and timed banners in the theme, scheduled social posts and email templates.
+2. List what you found, with the old and new wording, and get one yes for the whole set.
+3. Change them together, re-open each one to check, and log each change in `store/logs/action-log.csv`.
+A shopper who reads two different dates trusts neither.
+
 ## Saving
 - **New page or section:** create it as a draft or hidden page, or put it in a theme copy (`theme-change`).
 - **Live page or live announcement bar:** show the old text next to the new text, then wait for a yes.

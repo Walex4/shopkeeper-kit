@@ -20,7 +20,7 @@ Catch problems before they ship: fraud, bad addresses, wrong discounts and missi
 ## For each new order
 Pull it from `~~store platform`, then check:
 
-1. **Payment.** Captured or authorized, not pending. On WooCommerce, "On hold" means the payment needs checking.
+1. **Payment.** Captured or authorized, not pending. On WooCommerce, "On hold" means the store is still waiting to confirm the payment (for example a bank transfer): don't fulfill it yet.
 
 2. **Risk.** Read the platform's risk or fraud indicator first. Then look for these signals:
    - billing and shipping in different countries, or a known freight-forwarder address

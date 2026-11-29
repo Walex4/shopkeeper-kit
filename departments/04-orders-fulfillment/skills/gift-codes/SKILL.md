@@ -30,7 +30,7 @@ Always:
 
 ## By platform
 - **Shopify:** create a discount code (amount off products) with the product, usage limits, customer eligibility and end date. Re-read it to confirm.
-- **WooCommerce:** create a coupon: percentage discount 100, products = the item, usage limit per coupon 1, usage limit per user 1, allowed emails = the recipient, an expiry date, and individual use only.
+- **WooCommerce:** create a coupon: percentage discount 100, products = the item, usage limit per coupon 1, usage limit per user 1, limit usage to 1 item (otherwise every unit of that product in the cart is free), allowed emails = the recipient, an expiry date, and individual use only. Shipping is still charged unless a free-shipping method that accepts coupons is set up; tell the owner which.
 - **Etsy:** coupon options and limits change over time. Check the current limits in Sales and discounts. If a fully free order isn't possible, the owner places the order for the creator instead, and pays for it.
 
 ## Approval

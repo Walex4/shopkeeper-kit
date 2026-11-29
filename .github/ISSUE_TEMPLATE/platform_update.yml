@@ -1,0 +1,29 @@
+name: Platform notes are out of date
+description: Shopify, Etsy or WooCommerce changed a menu, a rule or a fee, and the platform notes no longer match.
+labels: ["platform-notes"]
+body:
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options: [Shopify, Etsy, WooCommerce, Another platform (new notes)]
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: What changed
+      description: What the notes say now, and what your admin shows instead.
+    validations:
+      required: true
+  - type: input
+    id: checked
+    attributes:
+      label: Date you checked
+      placeholder: 2026-12-01
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Link to the platform's own page, if there is one

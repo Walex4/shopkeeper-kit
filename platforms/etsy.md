@@ -2,6 +2,8 @@
 
 Skills read this file when `Platform: Etsy` is set in the store profile. Etsy is a marketplace, not your own site, so its rules take priority over anything in this kit.
 
+> **Testing status:** written from Etsy's own help pages and Seller Handbook. Not yet tested by this kit on a live Etsy shop. If you run an Etsy shop, please try it and open an issue with what didn't match.
+
 ## How to connect
 - **Usually:** the browser, signed in to Shop Manager by the owner. Claude never types the password or 2FA code.
 - **If available:** an Etsy connector, or a tool built on Etsy's Open API (the owner creates and connects the app; Claude never handles keys).

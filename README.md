@@ -1,5 +1,7 @@
 # Shopkeeper Kit
 
+![Shopkeeper Kit: run your shop from inside Claude. Free and open source, for Shopify, Etsy and WooCommerce stores.](assets/social-preview.png)
+
 **Run an online store from inside Claude.** Six departments, each with an agent, four skills, four prompts and an end-to-end workflow. Works with **Shopify, Etsy and WooCommerce**.
 
 Website: **[shopkeeperkit.com](https://shopkeeperkit.com)**
@@ -81,8 +83,10 @@ shopkeeper-kit/
 │   └── 06-running-the-store/
 ├── store-template/         ← copied to store/ on setup: your profile, logs, templates
 ├── scripts/build_plugin.py ← turns the folders into a Claude plugin
-├── plugin/shopkeeper-kit/ ← the built plugin (generated, don't edit by hand)
+├── plugin/shopkeeper-kit/  ← the built plugin (generated, don't edit by hand)
+├── site/                   ← the website, shopkeeperkit.com
 ├── PRO.md                  ← what the paid pack adds
+├── SECURITY.md             ← how to report a safety problem
 └── LICENSE                 ← MIT
 ```
 
@@ -108,8 +112,9 @@ The house rules also cover honest selling (no fake reviews, scarcity, "was" pric
 | Sales | Automatic discounts with start and end times | Sales and discounts | Scheduled sale prices, or coupons |
 | Storefront changes | Theme copy; you publish | Banner, announcement, sections | Staging or child theme; you push live |
 | Notes | `platforms/shopify.md` | `platforms/etsy.md` | `platforms/woocommerce.md` |
+| Tested | On a live store | Not yet: written from Etsy's docs | On a test site (11.3), not yet a live store |
 
-Other platforms (BigCommerce, Squarespace, Wix, TikTok Shop) are welcome as contributions. See `CONTRIBUTING.md`.
+Etsy and WooCommerce sellers: if something in the notes doesn't match your admin, please [open an issue](https://github.com/Walex4/shopkeeper-kit/issues/new/choose). Other platforms (BigCommerce, Squarespace, Wix, TikTok Shop) are welcome as contributions. See `CONTRIBUTING.md`.
 
 ---
 

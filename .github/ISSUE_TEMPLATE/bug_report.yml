@@ -1,0 +1,37 @@
+name: Something didn't work
+description: A skill, agent or the margin calculator did the wrong thing, or the install failed.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. Please don't paste customer details, order numbers, API keys or screenshots of your admin that show personal data.
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options: [Shopify, Etsy, WooCommerce, Other]
+    validations:
+      required: true
+  - type: input
+    id: skill
+    attributes:
+      label: Skill or agent
+      description: For example margin-check, sale-launcher or store-manager.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you asked Claude, what it did, and what you expected instead.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Kit version
+      description: From CHANGELOG.md or the plugin details, for example 0.3.0.
+  - type: dropdown
+    id: install
+    attributes:
+      label: How you use the kit
+      options: [Claude Code plugin, Plugin file in the Claude app, Folder in a Claude project]

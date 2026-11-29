@@ -20,7 +20,7 @@ Turn the week's data into three decisions. Compute everything in code from expor
 ## 1. Pull the data (last full week, Monday–Sunday, store time zone)
 - **Shopify:** ShopifyQL through `~~store platform`: sessions by referrer source, device and landing page; orders; conversion funnel (sessions → added to cart → reached checkout → orders); abandoned checkouts.
 - **Etsy:** Shop Manager → Stats: visits, sources, conversion, orders, revenue; listing-level views and favorites.
-- **WooCommerce:** WooCommerce → Analytics (orders, revenue, products), plus the site's analytics tool for sessions and sources.
+- **WooCommerce:** the Analytics menu (Revenue, Orders, Products), plus the site's analytics tool for sessions and sources.
 - Orders with line items, discounts and shipping, for profit.
 
 Save the raw exports in `store/reports/<week>/`. Do the math in a script.

@@ -32,7 +32,7 @@ Nothing important sneaks up on the owner. Every date is calculated from real num
 
 ## Steps
 1. Refresh every date above for the next 30 days. Write them into the profile's "Key dates" table, with the owner action needed.
-2. **Holiday order-by date:** once it's set, tell Storefront and Content. Site copy and captions may mention it as an estimate ("order by Dec 10 for delivery before Christmas, in most cases").
+2. **Holiday order-by date:** once it's set, tell Storefront and Content. Site copy and captions may mention it as an estimate ("order by Dec 10 for delivery before Christmas, in most cases"). If the date changes later, hand the change to `site-copy` so every page, post, banner and policy that mentions it changes together.
 3. **Reminders:** if scheduled tasks are available, create a reminder for each owner-action date (the day before, at the start of their day). Otherwise, list them at the top of each morning brief for the 3 days before.
 4. **Missed or at-risk dates:** flag them in the next brief with what can still be done.
 

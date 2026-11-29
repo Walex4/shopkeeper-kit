@@ -46,9 +46,11 @@ Then ask for a yes. Nothing is created before it.
   - Shop Manager → Marketing → Sales and discounts → create a sale with the percentage, the listings and the dates.
   - Confirm it appears as scheduled.
 - **WooCommerce:**
-  - Use scheduled sale prices on each product (bulk edit). Log every product in `store/logs/price-change-log.csv`.
-  - Or use a coupon if "use code X" is acceptable.
+  - For a dated sale with no code: on each product (and each variation of variable products), set the sale price and click "Schedule" to set the start and end dates. Dates are whole days in the site's time zone. Log every product in `store/logs/price-change-log.csv`.
+  - Bulk edit can set sale prices on many products at once but has no dates: the sale starts immediately and stays on. Only use it if the owner agrees, and create a reminder to remove the sale prices at the end.
+  - Or use a coupon if "use code X" is acceptable. Coupons have an expiry date but no start date, so create the coupon when the sale starts.
   - Automatic cart discounts need an extension. Check one is installed before writing "no code needed".
+  - On the first and last day, check a product page: scheduled prices switch with WordPress's scheduled tasks, which can run late on a quiet site.
 
 ## 4. Show it
 - Banner: hand to `theme-change` for a time-boxed banner or section on a theme copy. The owner publishes the copy. On Etsy, draft the shop announcement and sale message instead.
@@ -64,7 +66,7 @@ Each morning during the sale, `morning-brief` confirms:
 
 ## 6. Wrap up (the day after the end)
 - Confirm the discount shows EXPIRED or ENDED, and the banner is hidden.
-- WooCommerce: confirm the sale prices reverted. Log the reversions.
+- WooCommerce: open a few product pages and confirm the sale prices reverted (and remove any bulk-edit sale prices by hand). Log the reversions.
 - Write a recap in `store/logs/action-log.csv`: orders, revenue, profit, the best product, what to repeat next time.
 
 ## Never

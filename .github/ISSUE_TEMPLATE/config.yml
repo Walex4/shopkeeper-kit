@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Report a safety problem privately
+    url: https://github.com/Walex4/shopkeeper-kit/security/advisories/new
+    about: A way the kit could leak data, spend money or act without the owner's yes. Please don't post these publicly.

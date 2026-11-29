@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.3.0 (ready for launch)
+- **WooCommerce, checked on a test site (WooCommerce 11.3):**
+  - `sale-launcher` no longer tells Claude to schedule sales with bulk edit. Bulk edit has no dates, so a sale set that way never ends by itself. Dated sales now go on each product (and each variation), with a reminder if bulk edit is used.
+  - `gift-codes` limits a free-product coupon to 1 item, so a gifted code can't make several units free.
+  - Platform notes: Analytics and Payments are their own menus, coupons have no start date, scheduled sale dates are whole days, and what each order status means.
+- **Shopify, from a live store:** what to do when the API can't edit store policies, the rich-text editor's Save button, and keeping one fact consistent across pages, posts and banners.
+- `site-copy` has a "when a fact changes everywhere" sweep, and `deadline-watch` hands date changes to it.
+- Each platform note and the README say how that platform was tested. Etsy is written from Etsy's docs and still needs a live-shop tester.
+- New: issue forms, a pull request checklist that protects the house rules, `SECURITY.md`, and an automatic check on every pull request.
+- The website now lives in `site/`, with a preview image for link cards.
+
 ## 0.2.1
 - Finished the rename in skill and agent descriptions.
 
