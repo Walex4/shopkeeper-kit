@@ -1,0 +1,12 @@
+# Cloudflare Pages settings for shopkeeperkit.com.
+# The static site is in site/; functions/ holds the one server route (the Pro waitlist).
+name = "shopkeeper-kit"
+pages_build_output_dir = "site"
+compatibility_date = "2026-11-01"
+
+# Pro waitlist: email, date joined, page joined from. Nothing else.
+# Schema: CREATE TABLE waitlist (email TEXT PRIMARY KEY, created_at TEXT NOT NULL, source TEXT NOT NULL DEFAULT 'site');
+[[d1_databases]]
+binding = "DB"
+database_name = "shopkeeperkit-waitlist"
+database_id = "84621635-c00e-403e-a7e9-29179b375dd6"

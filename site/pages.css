@@ -1,0 +1,92 @@
+/* Shared styles for the inner pages (about, help, privacy, joined).
+   Tokens match index.html. */
+:root {
+  --blue: #2340d3;
+  --blue-deep: #18299a;
+  --paper: #fbfbf8;
+  --ink: #151922;
+  --mist: #eef1fb;
+  --tag: #ffd54a;
+  --muted: #596072;
+  --rule: #d9deec;
+  --sans: "Archivo", system-ui, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, monospace;
+  --wrap: 1120px;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 1.125rem;
+  line-height: 1.6;
+  font-variation-settings: "wdth" 100;
+}
+a { color: inherit; text-underline-offset: 3px; }
+:focus-visible { outline: 3px solid var(--tag); outline-offset: 3px; border-radius: 2px; }
+.wrap { max-width: var(--wrap); margin: 0 auto; padding: 0 24px; }
+
+.front { background: var(--blue); color: #fff; }
+header.bar { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 22px 0; }
+.mark { display: flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 800; font-variation-settings: "wdth" 115; font-size: 1.05rem; }
+.mark img { width: 30px; height: 30px; border-radius: 7px; background: #fff; }
+nav.links { display: flex; gap: 22px; font-size: 0.98rem; }
+nav.links a { text-decoration: none; opacity: 0.9; }
+nav.links a:hover, nav.links a[aria-current="page"] { opacity: 1; text-decoration: underline; text-underline-offset: 4px; }
+
+.page-head { padding: 28px 0 64px; }
+.page-head h1 {
+  margin: 0 0 16px;
+  font-weight: 850;
+  font-variation-settings: "wdth" 125;
+  font-size: clamp(2.3rem, 5.4vw, 4.2rem);
+  line-height: 0.98;
+  letter-spacing: -0.015em;
+  max-width: 14ch;
+}
+.page-head p { margin: 0; font-size: 1.25rem; line-height: 1.5; max-width: 46ch; color: #e6eaff; }
+
+main { padding: 72px 0 96px; }
+.doc { max-width: 70ch; }
+.doc h2 {
+  font-weight: 800; font-variation-settings: "wdth" 115;
+  font-size: clamp(1.6rem, 3vw, 2.1rem); line-height: 1.1; letter-spacing: -0.01em;
+  margin: 56px 0 14px;
+}
+.doc h2:first-child { margin-top: 0; }
+.doc h3 { font-size: 1.18rem; font-weight: 750; font-variation-settings: "wdth" 108; margin: 30px 0 6px; }
+.doc p { margin: 0 0 16px; }
+.doc ul, .doc ol { margin: 0 0 18px; padding-left: 1.2em; }
+.doc li { margin: 0 0 8px; }
+.doc .lead { font-size: 1.25rem; line-height: 1.5; }
+.muted { color: var(--muted); }
+
+.inline-code { font-family: var(--mono); font-size: 0.86rem; background: var(--mist); padding: 2px 5px; border-radius: 4px; overflow-wrap: anywhere; }
+.cmd { display: block; background: var(--ink); color: #fff; border-radius: 10px; padding: 12px 14px; font-family: var(--mono); font-size: 0.86rem; margin: 6px 0 16px; overflow-wrap: anywhere; }
+
+/* Problem / fix pairs on the help page */
+.fix { border-top: 1px solid var(--rule); padding: 20px 0 6px; }
+.fix:last-of-type { border-bottom: 1px solid var(--rule); margin-bottom: 18px; }
+.fix h3 { margin: 0 0 6px; }
+
+.box { background: var(--mist); border-radius: 12px; padding: 22px 24px 8px; margin: 22px 0; }
+.box h3 { margin-top: 0; }
+
+.btn { display: inline-block; background: var(--tag); color: var(--ink); font-weight: 700; text-decoration: none; padding: 12px 20px; border-radius: 10px; }
+.btn:hover { background: #ffe07a; }
+
+footer { background: var(--ink); color: #c9cedb; padding: 46px 0 56px; font-size: 0.95rem; }
+footer .row { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 18px 40px; }
+footer p { margin: 0; max-width: 62ch; }
+footer a { color: #fff; }
+footer nav { display: flex; flex-wrap: wrap; gap: 8px 18px; }
+
+@media (max-width: 600px) {
+  .wrap { padding: 0 16px; }
+  nav.links { gap: 14px; font-size: 0.92rem; }
+  nav.links .hide-sm { display: none; }
+  .page-head { padding-bottom: 48px; }
+  main { padding: 52px 0 72px; }
+}

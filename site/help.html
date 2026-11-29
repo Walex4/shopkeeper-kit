@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Help · Shopkeeper Kit</title>
+<meta name="description" content="Fixes for common Shopkeeper Kit problems, and how to report one we haven't seen.">
+<link rel="canonical" href="https://shopkeeperkit.com/help">
+<meta property="og:title" content="Shopkeeper Kit help">
+<meta property="og:description" content="Fixes for common problems, and how to report one.">
+<meta property="og:url" content="https://shopkeeperkit.com/help">
+<meta property="og:image" content="https://shopkeeperkit.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="/icon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#2340d3">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/pages.css">
+</head>
+<body>
+<div class="front">
+  <div class="wrap">
+    <header class="bar">
+      <a class="mark" href="/"><img src="/icon.png" alt="">Shopkeeper Kit</a>
+      <nav class="links" aria-label="Main">
+        <a class="hide-sm" href="/#start">Install</a>
+        <a href="/about">About</a>
+        <a href="/help" aria-current="page">Help</a>
+        <a class="hide-sm" href="https://github.com/Walex4/shopkeeper-kit">GitHub</a>
+      </nav>
+    </header>
+    <div class="page-head">
+      <h1>Something not working?</h1>
+      <p>Most problems have a quick fix below. If yours isn’t here, tell us and we’ll look at it.</p>
+    </div>
+  </div>
+</div>
+
+<main>
+  <div class="wrap"><div class="doc">
+    <h2>Installing</h2>
+
+    <div class="fix">
+      <h3>Claude Code doesn’t recognize the install command</h3>
+      <p>Update Claude Code to the latest version and try again. If it still fails, add the kit’s marketplace first, then install from it:</p>
+      <code class="cmd">/plugin marketplace add Walex4/shopkeeper-kit</code>
+      <code class="cmd">/plugin install shopkeeper-kit@shopkeeper-kit</code>
+    </div>
+
+    <div class="fix">
+      <h3>I added the plugin file, but Claude doesn’t seem to use it</h3>
+      <p>In the Claude app, check that Shopkeeper Kit is turned on under <b>Customize → Plugins</b>, then start a new conversation. Plugins load when a conversation starts, so one that was already open won’t see it.</p>
+    </div>
+
+    <div class="fix">
+      <h3>Claude says it can’t find <span class="inline-code">store-profile.md</span></h3>
+      <p>Say <b>“Set up my store.”</b> first. That creates the <span class="inline-code">store/</span> folder with your profile, logs and approvals list. In the Claude app, connect a folder or use a project first, so Claude has somewhere to save those files.</p>
+    </div>
+
+    <h2>While it’s working</h2>
+
+    <div class="fix">
+      <h3>Claude can’t see my orders or products</h3>
+      <p>Connect your platform’s connector in Claude, such as the Shopify connector. Without one, Claude can use the browser while you stay signed in to your store admin. Your platform’s notes in the kit list the options: <a href="https://github.com/Walex4/shopkeeper-kit/blob/main/platforms/shopify.md">Shopify</a>, <a href="https://github.com/Walex4/shopkeeper-kit/blob/main/platforms/etsy.md">Etsy</a>, <a href="https://github.com/Walex4/shopkeeper-kit/blob/main/platforms/woocommerce.md">WooCommerce</a>.</p>
+    </div>
+
+    <div class="fix">
+      <h3>Claude asked me to pay, sign in or click something myself</h3>
+      <p>That’s on purpose. Under the house rules, paying suppliers, buying, refunds, ad spend, passwords and sign-ins stay with you. Claude prepares everything up to that point and tells you exactly what to click.</p>
+    </div>
+
+    <div class="fix">
+      <h3>The margin numbers look wrong</h3>
+      <p>The margin check uses the fees in the “Money” section of <span class="inline-code">store/store-profile.md</span>. Ask Claude to <b>“look up my current payment and platform fees and update my store profile”</b>, then run the check again.</p>
+    </div>
+
+    <div class="fix">
+      <h3>My store admin doesn’t match what Claude expected</h3>
+      <p>Platforms move buttons and rename menus often. Tell Claude what you see on the screen and it will adjust. Then please <a href="https://github.com/Walex4/shopkeeper-kit/issues/new?template=platform_update.yml">send a platform update</a> so the notes get fixed for everyone.</p>
+    </div>
+
+    <div class="fix">
+      <h3>Claude did something the house rules say it shouldn’t</h3>
+      <p>Stop the conversation, and check what changed in your store admin. Then <a href="https://github.com/Walex4/shopkeeper-kit/security/advisories/new">report it privately</a> so we can fix it before others run into it. The house rules are instructions Claude follows, not a lock, so give each connector only the access you’re comfortable with.</p>
+    </div>
+
+    <h2>Updating and removing</h2>
+    <ul>
+      <li><b>Claude Code:</b> update with <span class="inline-code">/plugin marketplace update shopkeeper-kit</span>, remove with <span class="inline-code">/plugin uninstall shopkeeper-kit</span>.</li>
+      <li><b>Claude app:</b> download the <a href="https://github.com/Walex4/shopkeeper-kit/releases/latest">latest plugin file</a> and add it again, or turn the plugin off under Customize → Plugins.</li>
+      <li>Your <span class="inline-code">store/</span> folder stays as it is either way. It’s your data.</li>
+    </ul>
+
+    <h2>Report a problem</h2>
+    <p>If none of the above fits, tell us. A good report gets fixed faster.</p>
+    <div class="box">
+      <h3>Please include</h3>
+      <ul>
+        <li>Your platform (Shopify, Etsy or WooCommerce) and how you use Claude (Claude Code, the Claude app, or the kit as a folder).</li>
+        <li>The kit version, shown on the <a href="https://github.com/Walex4/shopkeeper-kit/releases">releases page</a> you downloaded from.</li>
+        <li>What you asked Claude, what happened, and what you expected.</li>
+        <li>A screenshot if it helps, with customer names, emails and addresses covered.</li>
+      </ul>
+      <p><b>Never include</b> passwords, API keys, verification codes or your customers’ details.</p>
+    </div>
+    <ul>
+      <li><a href="https://github.com/Walex4/shopkeeper-kit/issues/new?template=bug_report.yml">Report a bug</a> on GitHub (public).</li>
+      <li><a href="https://github.com/Walex4/shopkeeper-kit/issues/new?template=platform_update.yml">Send a platform update</a> when your admin has changed.</li>
+      <li><a href="https://github.com/Walex4/shopkeeper-kit/security/advisories/new">Report a safety problem privately</a>.</li>
+      <li>No GitHub account? Email <a href="mailto:hello@shopkeeperkit.com">hello@shopkeeperkit.com</a>.</li>
+    </ul>
+  </div></div>
+</main>
+
+<footer>
+  <div class="wrap row">
+    <p>Shopkeeper Kit is an independent project, not affiliated with or endorsed by Anthropic, Shopify, Etsy, WooCommerce or Automattic. Nothing here is legal, tax or financial advice.</p>
+    <nav aria-label="Footer"><a href="/about">About</a><a href="/help">Help</a><a href="/privacy">Privacy</a><a href="https://github.com/Walex4/shopkeeper-kit">GitHub</a></nav>
+  </div>
+</footer>
+</body>
+</html>

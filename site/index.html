@@ -212,6 +212,19 @@
 
   .pro { max-width: 68ch; }
   .pro p { margin: 0 0 16px; }
+  .waitlist { margin-top: 34px; padding: 26px 26px 10px; background: var(--mist); border-radius: 12px; max-width: 620px; }
+  .waitlist > label { display: block; font-weight: 750; font-size: 1.15rem; font-variation-settings: "wdth" 108; margin: 0 0 12px; }
+  .wl-row { display: flex; gap: 10px; flex-wrap: wrap; }
+  .wl-row input { flex: 1 1 240px; min-width: 0; font: 400 1rem var(--sans); color: var(--ink); background: #fff; border: 1.5px solid var(--ink); border-radius: 10px; padding: 12px 14px; }
+  .wl-row input[aria-invalid="true"] { border-color: #b3261e; }
+  .wl-row button { font: 700 1rem var(--sans); border: 0; border-radius: 10px; background: var(--ink); color: #fff; padding: 12px 20px; cursor: pointer; }
+  .wl-row button:hover { background: var(--blue-deep); }
+  .wl-row button[disabled] { opacity: 0.6; cursor: progress; }
+  .wl-hp { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+  .waitlist .wl-note { font-size: 0.92rem; color: var(--muted); margin: 12px 0 6px; }
+  .waitlist .wl-status { font-weight: 700; margin: 0 0 12px; min-height: 1.4em; }
+  .waitlist .wl-status.err { color: #b3261e; }
+  .foot-links a { margin-right: 14px; }
 
   footer { background: var(--ink); color: #c9cedb; padding: 46px 0 56px; font-size: 0.95rem; }
   footer .row { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 18px 40px; }
@@ -251,10 +264,11 @@
     <header class="bar">
       <a class="mark" href="/"><img src="icon.png" alt="">Shopkeeper Kit</a>
       <nav class="links" aria-label="Main">
-        <a class="hide-sm" href="#example">Example</a>
         <a class="hide-sm" href="#prompts">Prompts</a>
         <a class="hide-sm" href="#start">Install</a>
         <a class="hide-sm" href="#faq">FAQ</a>
+        <a class="hide-sm" href="/about">About</a>
+        <a href="/help">Help</a>
         <a href="https://github.com/Walex4/shopkeeper-kit">GitHub</a>
       </nav>
     </header>
@@ -687,7 +701,7 @@
       <h2>Questions</h2>
       <details>
         <summary>What does it cost?</summary>
-        <p>The kit is free and MIT-licensed. You use it with your own Claude plan and your own store. A paid Pro pack is planned for extras, and nothing in the free kit is held back for it.</p>
+        <p>The kit is free and MIT-licensed. You use it with your own Claude plan and your own store. A paid Pro pack is planned for extras, and nothing in the free kit is held back for it. <a href="#pro">Join the Pro waitlist</a> to hear when it opens.</p>
       </details>
       <details>
         <summary>Can Claude spend my money or change prices on its own?</summary>
@@ -728,7 +742,18 @@
     <div class="wrap"><div class="pro">
       <h2>Free, and staying free</h2>
       <p>The whole core is free and MIT-licensed: 6 agents, 27 skills, 24 prompts, 6 workflows, platform notes, a store template and a margin calculator.</p>
-      <p>Shopkeeper Kit Pro is a planned paid pack for sellers who want more done for them: seasonal campaign kits, a graphics generator, Reel templates, a live store dashboard, scheduled routines, niche playbooks and email sequences. Nothing in the core is held back to sell it. <a href="https://github.com/Walex4/shopkeeper-kit/blob/main/PRO.md">What Pro adds</a></p>
+      <p>Shopkeeper Kit Pro is a planned paid pack for sellers who want more done for them: seasonal campaign kits, a graphics generator, Reel templates, a live store dashboard, scheduled routines, niche playbooks and email sequences. Nothing in the core is held back to sell it, and like the free kit, Pro will never hold your passwords or store logins. <a href="https://github.com/Walex4/shopkeeper-kit/blob/main/PRO.md">What Pro adds</a></p>
+      <form class="waitlist" id="waitlist" action="/api/waitlist" method="post" novalidate>
+        <label for="wl-email">Get an email when Pro opens</label>
+        <div class="wl-row">
+          <input id="wl-email" name="email" type="email" autocomplete="email" inputmode="email" required maxlength="254" placeholder="you@yourshop.com" aria-describedby="wl-note wl-status">
+          <button type="submit">Join the waitlist</button>
+        </div>
+        <div class="wl-hp" aria-hidden="true"><label for="wl-website">Leave this empty</label><input id="wl-website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+        <input type="hidden" name="source" value="home">
+        <p class="wl-note" id="wl-note">We’ll email you when Pro opens, with what it costs. No sharing, unsubscribe anytime. <a href="/privacy">Privacy</a></p>
+        <p class="wl-status" id="wl-status" role="status" aria-live="polite"></p>
+      </form>
     </div></div>
   </section>
 </main>
@@ -736,7 +761,7 @@
 <footer>
   <div class="wrap row">
     <p>Shopkeeper Kit is an independent project, not affiliated with or endorsed by Anthropic, Shopify, Etsy, WooCommerce or Automattic. Platform rules and fees change, so check each platform’s own pages. Nothing here is legal, tax or financial advice. This site counts visits with Cloudflare Web Analytics, which uses no cookies.</p>
-    <p><a href="https://github.com/Walex4/shopkeeper-kit">GitHub</a> &nbsp; <a href="https://github.com/Walex4/shopkeeper-kit/blob/main/LICENSE">MIT license</a></p>
+    <p class="foot-links"><a href="/about">About</a> <a href="/help">Help</a> <a href="/privacy">Privacy</a> <a href="https://github.com/Walex4/shopkeeper-kit">GitHub</a> <a href="https://github.com/Walex4/shopkeeper-kit/blob/main/LICENSE">MIT license</a></p>
   </div>
 </footer>
 
@@ -792,6 +817,32 @@
       });
       select(tabs[0]);
     });
+
+    // Pro waitlist (without JavaScript the form posts normally and lands on /joined)
+    var wl = document.getElementById('waitlist');
+    if (wl && window.fetch && window.FormData) {
+      var wlEmail = document.getElementById('wl-email');
+      var wlStatus = document.getElementById('wl-status');
+      var wlButton = wl.querySelector('button[type="submit"]');
+      function wlSay(text, isError) {
+        wlStatus.textContent = text;
+        wlStatus.className = 'wl-status' + (isError ? ' err' : '');
+        wlEmail.setAttribute('aria-invalid', isError ? 'true' : 'false');
+      }
+      wl.addEventListener('submit', function (e) {
+        e.preventDefault();
+        if (!wlEmail.value.trim() || !wlEmail.checkValidity()) { wlSay('Please enter a valid email address.', true); wlEmail.focus(); return; }
+        wlButton.disabled = true; wlSay('');
+        fetch(wl.action, { method: 'POST', body: new FormData(wl), headers: { Accept: 'application/json' } })
+          .then(function (r) { return r.json().catch(function () { return { ok: false }; }); })
+          .then(function (d) {
+            if (d && d.ok) { wlSay(d.message || "You're on the list."); wl.reset(); }
+            else wlSay((d && d.message) || 'That didn’t work. Please try again.', true);
+          })
+          .catch(function () { wlSay('That didn’t work. Please check your connection and try again.', true); })
+          .then(function () { wlButton.disabled = false; });
+      });
+    }
 
     // Latest release from GitHub (falls back to the text already on the page)
     fetch('https://api.github.com/repos/Walex4/shopkeeper-kit/releases/latest')
