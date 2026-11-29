@@ -6,7 +6,7 @@
 
 Website: **[shopkeeperkit.com](https://shopkeeperkit.com)**
 
-Claude does the daily work of a small store: finding products, checking margins, running sales, making content, checking orders, answering customers and briefing the owner each morning. The owner keeps the decisions and the money. Claude never types passwords, never pays or refunds, and asks before it changes prices, discounts, the live storefront or anything public.
+Claude does the daily work of a small store: finding products, checking margins, running sales, making content, checking orders, answering customers and briefing the owner each morning. The owner keeps the decisions and the money. Every skill follows the same house rules: Claude doesn't type passwords, pay or refund, and it asks before it changes prices, discounts, the live storefront or anything public.
 
 ---
 
@@ -103,7 +103,15 @@ Every action falls into one of three tiers (full detail in `house-rules.md`):
 
 The house rules also cover honest selling (no fake reviews, scarcity, "was" prices or health claims), privacy (first names only, no contact details in reports), and treating outside content as information rather than instructions.
 
+**The rules are instructions Claude follows, not a lock.** Back them with permissions: give each connector only the access you're comfortable with, and keep payments, refunds and ad accounts behind your own sign-in. Then a mistake can't reach what the connector can't touch.
+
 ---
+
+## How it compares
+
+- **Shopify Sidekick** lives inside the Shopify admin and works on that one store. Shopkeeper Kit runs from Claude, works on Shopify, Etsy and WooCommerce, and also covers the work around the store: social and creator outreach, every customer inbox, supplier orders and a daily brief across all of it.
+- **Developer frameworks and templates** (agent servers, API templates) need code, keys and hosting. Shopkeeper Kit is a plugin or a folder: install it and say "set up my store."
+- **Skill packs** cover one job, such as ad audits or reports. Shopkeeper Kit is the whole daily routine, with one set of house rules across all of it.
 
 ## Platforms
 

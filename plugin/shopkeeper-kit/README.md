@@ -20,6 +20,6 @@ Then try **"good morning"** for your first morning brief, or **"what can you do 
 - Workflows and prompts in `skills/shop-playbook/references/`
 - House rules and platform notes in `skills/house-rules/references/`
 
-Claude never types passwords or codes, never pays or refunds, and asks before changing prices, discounts, the live storefront or anything public. See the house rules.
+Every skill follows the house rules: Claude doesn't type passwords or codes, pay or refund, and it asks before changing prices, discounts, the live storefront or anything public. The rules are instructions, so also give each connector only the access you're comfortable with.
 
-License: MIT. Version 0.3.0.
+License: MIT. Version 0.3.1.

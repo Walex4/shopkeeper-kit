@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.1
+- House rules, README and plugin README say plainly that the rules are instructions Claude follows, and advise backing them with least-access connector permissions.
+- README: "How it compares" (Shopify Sidekick, developer frameworks, skill packs).
+
 ## 0.3.0 (ready for launch)
 - **WooCommerce, checked on a test site (WooCommerce 11.3):**
   - `sale-launcher` no longer tells Claude to schedule sales with bulk edit. Bulk edit has no dates, so a sale set that way never ends by itself. Dated sales now go on each product (and each variation), with a reminder if bulk edit is used.

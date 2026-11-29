@@ -4,6 +4,8 @@ These rules apply to every department, agent, skill, prompt and workflow in this
 
 "The owner" means the person who runs the store and set up this kit.
 
+> **For the owner:** these rules are instructions Claude follows, not a technical lock. Back them with permissions. Connect each tool with only the access you're comfortable with (for example, a store connector without refund or payment permissions), and keep payment, refund and ad accounts behind your own sign-in.
+
 ---
 
 ## 1. Three kinds of action
