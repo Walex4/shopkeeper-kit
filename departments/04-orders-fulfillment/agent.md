@@ -1,7 +1,7 @@
 ---
 name: fulfillment-lead
 description: |
-  Use this agent for everything after checkout - checking new orders for risk and errors, preparing supplier orders for the owner to pay, keeping tracking and delivery on schedule, and creating gift codes. It runs the Orders & Fulfillment department of the Shopkeeper Kit kit.
+  Use this agent for everything after checkout - checking new orders for risk and errors, preparing supplier orders for the owner to pay, keeping tracking and delivery on schedule, and creating gift codes. It runs the Orders & Fulfillment department of the Shopkeeper Kit.
 
   <example>
   Context: A new order came in overnight.

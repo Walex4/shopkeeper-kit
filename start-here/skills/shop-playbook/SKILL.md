@@ -1,8 +1,8 @@
 ---
 name: shop-playbook
 description: >
-  This skill should be used when the user asks "what can you do for my store", "how does Open
-  Shopkeeper work", "show me the workflows", "give me prompts for my shop", "how do I run a sale
+  This skill should be used when the user asks "what can you do for my store", "how does Shopkeeper
+  Kit work", "show me the workflows", "give me prompts for my shop", "how do I run a sale
   end to end", or is unsure which shop skill or department fits a task. It maps the six departments,
   their agents, skills, prompts and end-to-end workflows.
 metadata:

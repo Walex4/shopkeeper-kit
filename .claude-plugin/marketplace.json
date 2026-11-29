@@ -5,14 +5,14 @@
   },
   "metadata": {
     "description": "Run an online store from inside Claude: six departments (products, storefront, content, orders, customer desk, running the store) with agents, skills, prompts and workflows for Shopify, Etsy and WooCommerce.",
-    "version": "0.2.0"
+    "version": "0.2.1"
   },
   "plugins": [
     {
       "name": "shopkeeper-kit",
       "source": "./plugin/shopkeeper-kit",
       "description": "Run an online store from inside Claude: six departments (products, storefront, content, orders, customer desk, running the store) with agents, skills, prompts and workflows for Shopify, Etsy and WooCommerce.",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "license": "MIT",
       "homepage": "https://github.com/Walex4/shopkeeper-kit",
       "keywords": [

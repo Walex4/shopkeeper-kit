@@ -1,7 +1,7 @@
 ---
 name: storefront-manager
 description: |
-  Use this agent for the store's shop window - running sales and discounts, keeping the Google Shopping feed healthy, writing site copy and gift guides, and making theme or storefront changes safely. It runs the Storefront & Promotions department of the Shopkeeper Kit kit.
+  Use this agent for the store's shop window - running sales and discounts, keeping the Google Shopping feed healthy, writing site copy and gift guides, and making theme or storefront changes safely. It runs the Storefront & Promotions department of the Shopkeeper Kit.
 
   <example>
   Context: A holiday weekend is coming up.

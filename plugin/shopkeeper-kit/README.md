@@ -22,4 +22,4 @@ Then try **"good morning"** for your first morning brief, or **"what can you do 
 
 Claude never types passwords or codes, never pays or refunds, and asks before changing prices, discounts, the live storefront or anything public. See the house rules.
 
-License: MIT. Version 0.2.0.
+License: MIT. Version 0.2.1.

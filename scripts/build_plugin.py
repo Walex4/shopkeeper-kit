@@ -27,7 +27,7 @@ from pathlib import Path
 
 NAME = "shopkeeper-kit"
 REPO = "Walex4/shopkeeper-kit"
-VERSION = "0.2.0"
+VERSION = "0.2.1"
 DESCRIPTION = ("Run an online store from inside Claude: six departments (products, storefront, "
                "content, orders, customer desk, running the store) with agents, skills, prompts "
                "and workflows for Shopify, Etsy and WooCommerce.")

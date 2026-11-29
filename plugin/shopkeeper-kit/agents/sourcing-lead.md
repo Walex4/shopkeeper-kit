@@ -1,7 +1,7 @@
 ---
 name: sourcing-lead
 description: |
-  Use this agent for product and supplier work in an online store - finding new products, checking margins, writing listings, and lining up backup suppliers. It runs the Products & Sourcing department of the Shopkeeper Kit kit.
+  Use this agent for product and supplier work in an online store - finding new products, checking margins, writing listings, and lining up backup suppliers. It runs the Products & Sourcing department of the Shopkeeper Kit.
 
   <example>
   Context: The owner wants to grow the catalog before a holiday.

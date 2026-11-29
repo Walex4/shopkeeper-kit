@@ -1,7 +1,7 @@
 ---
 name: content-lead
 description: |
-  Use this agent for free traffic - planning and producing Instagram Stories and Reels, TikToks and Pinterest pins, writing captions, and running a gifted-creator program. It runs the Content & Social department of the Shopkeeper Kit kit.
+  Use this agent for free traffic - planning and producing Instagram Stories and Reels, TikToks and Pinterest pins, writing captions, and running a gifted-creator program. It runs the Content & Social department of the Shopkeeper Kit.
 
   <example>
   Context: The store has no budget for ads.
