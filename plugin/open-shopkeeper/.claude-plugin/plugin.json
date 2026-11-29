@@ -1,0 +1,20 @@
+{
+  "name": "open-shopkeeper",
+  "version": "0.1.1",
+  "description": "Run an online store from inside Claude: six departments (products, storefront, content, orders, customer desk, running the store) with agents, skills, prompts and workflows for Shopify, Etsy and WooCommerce.",
+  "author": {
+    "name": "Open Shopkeeper contributors"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/Walex4/open-shopkeeper",
+  "repository": "https://github.com/Walex4/open-shopkeeper",
+  "keywords": [
+    "ecommerce",
+    "shopify",
+    "etsy",
+    "woocommerce",
+    "dropshipping",
+    "small-business",
+    "store-operations"
+  ]
+}
