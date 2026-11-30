@@ -1,5 +1,8 @@
 # Changelog
 
+## Unreleased
+- House rules: "Review before done", a required check before any task is called done or anything is sent, posted or published: see it as a customer does, one number everywhere, links agree with the message, plan the next switch, hold work behind a blocked step, and report what was checked. From a live store, where a sale switch left one page showing the old discount.
+
 ## 0.3.1
 - House rules, README and plugin README say plainly that the rules are instructions Claude follows, and advise backing them with least-access connector permissions.
 - README: "How it compares" (Shopify Sidekick, developer frameworks, skill packs).
